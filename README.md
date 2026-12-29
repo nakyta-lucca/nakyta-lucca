@@ -1,16 +1,20 @@
-## Hi there 👋
+## Oláá, eu sou a Nakyta 👋
 
-<!--
-**nakyta-lucca/nakyta-lucca** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+De negócios a tecnologia, de geopolítica a viagens: curiosidade para explorar, ideias para conectar e projetos para tirar do papel.
 
-Here are some ideas to get you started:
+*From business to technology, from geopolitics to travel: curious to explore, passionate about connecting ideas, and driven to turn projects into reality.*
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Projects:
+
+**Ideathon da WoHackers**: criei o site para publicação das soluções por equipe, com avaliação individual dos jurados (https://ideathon-wohackers-12122026.lovable.app/). Em breve, o passo a passo por aqui.
+
+**Circular Capital**: projeto sobre resíduos agroindustriais, 2º lugar no Hackathon de Inovação Climática em São Paulo (dez/2026), feito em equipe. Em breve, mais explicações por aqui.
+
+## 📫 How to reach me: 
+[LinkedIn](https://www.linkedin.com/in/nakyta-lucca/)
+
+## 🛼 Fun fact: 
+Pratico corrida em um pace que mantém as corridas de rua democráticas e movimentadas.
+
+## 🌐 Ask me about:
+Geopolítica. Tenho opiniões... graduação e especialização no assunto, vale um café.
