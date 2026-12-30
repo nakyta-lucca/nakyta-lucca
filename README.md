@@ -6,7 +6,7 @@ De negócios a tecnologia, de geopolítica a viagens: curiosidade para explorar,
 
 ## 🚀 Projects:
 
-**Ideathon da WoHackers**: criei o site para publicação das soluções por equipe, com avaliação individual dos jurados (https://ideathon-wohackers-12122026.lovable.app/). Em breve, o passo a passo por aqui.
+**Ideathon da WoHackers (https://github.com/nakyta-lucca/ideathon-wohackers-20261212)**: criei o site para publicação das soluções por equipe e avaliação individual dos jurados (https://ideathon-wohackers-12122026.lovable.app/).
 
 **Circular Capital**: projeto sobre resíduos agroindustriais, 2º lugar no Hackathon de Inovação Climática em São Paulo (dez/2026), feito em equipe. Em breve, mais explicações por aqui.
 
